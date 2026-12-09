@@ -1,6 +1,6 @@
 {
-  "versionName": "v0.2.1",
-  "versionCode": 11,
-  "releaseNotes": "- Thêm cập nhật AABox trực tuyến.\n- Chuyển Dữ liệu xe vào mục Nâng cao.",
-  "releaseLink": "https://raw.githubusercontent.com/Caria-L/AABox/main/AABox-v0.2.apk"
+  "versionName": "v0.2.2",
+  "versionCode": 12,
+  "releaseNotes": "- Bản phát hành để kiểm tra cập nhật trực tuyến từ AABox v0.2.1.",
+  "releaseLink": "https://raw.githubusercontent.com/Caria-L/AABox/main/AABox.apk"
 }
